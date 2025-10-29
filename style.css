@@ -1,0 +1,65 @@
+/* === Genel Ayarlar === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: hsl(212, 45%, 89%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* === Kart Konteyner === */
+.qr-card {
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 300px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* QR Görseli kısmı */
+.qr-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* İçerik kısmı (başlık + paragraf) */
+.qr-content {
+  padding: 1.5rem;
+}
+
+.qr-content h1 {
+  font-size: 1.1rem;
+  color: hsl(220, 15%, 55%);
+  margin-bottom: 1rem;
+}
+
+.qr-content p {
+  font-size: 0.9rem;
+  color: hsl(220, 15%, 70%);
+  line-height: 1.5;
+}
+
+/* Responsive ayar: geniş ekranlarda orta hizala genişleme */
+@media (min-width: 480px) {
+  .qr-card {
+    width: 330px;
+  }
+
+  .qr-content h1 {
+    font-size: 1.2rem;
+  }
+
+  .qr-content p {
+    font-size: 1rem;
+  }
+}
